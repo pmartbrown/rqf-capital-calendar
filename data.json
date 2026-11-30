@@ -33,7 +33,7 @@
   ],
   "capital_in": 2020000.0,
   "capital_returned": 0.0,
-  "generated": "2026-11-30T04:58:39-06:00",
+  "generated": "2026-11-30T17:58:05-06:00",
   "source": "HubSpot RQF pipelines: EMD, POF, Stack, Double Close, Echo, GAP",
   "notes": "Pool = capital ledger (capital_events.json) summed to today: contributions in minus returns to investors. Deployed(confirmed,f=true)=Wired Amount out, no Return Wire Amount logged (GAP only if Signed&Funded after 2026-03-01); out from Signed&Funded until returned. err=true: HubSpot record inconsistent but still counted until corrected. probable=02-approved + committed-not-yet-wired. onhold=00/01 pipeline watch (not in math).",
   "deals": [
@@ -200,8 +200,8 @@
       "s": "2026-10-06",
       "e": "2027-12-31",
       "c": "2026-10-06",
-      "err": true,
-      "note": "HubSpot: stage says returned/fell-through, no return amount",
+      "err": false,
+      "note": "",
       "od": true,
       "odd": 3
     },
@@ -214,20 +214,6 @@
       "s": "2026-10-28",
       "e": "2027-12-31",
       "c": "2026-10-28",
-      "err": false,
-      "note": "",
-      "od": false,
-      "odd": 0
-    },
-    {
-      "n": "1622 Linn St Cincinnati OH (Echo)",
-      "t": "Echo",
-      "l": "confirmed",
-      "f": true,
-      "a": 251477.17,
-      "s": "2026-11-24",
-      "e": "2027-12-31",
-      "c": "2026-11-24",
       "err": false,
       "note": "",
       "od": false,
@@ -298,20 +284,6 @@
       "s": "2026-11-19",
       "e": "2027-12-31",
       "c": "2026-11-19",
-      "err": false,
-      "note": "",
-      "od": false,
-      "odd": 0
-    },
-    {
-      "n": "1622 Linn St Cincinnati OH (DC)",
-      "t": "DC",
-      "l": "confirmed",
-      "f": true,
-      "a": 502062.58,
-      "s": "2026-11-25",
-      "e": "2027-12-31",
-      "c": "2026-11-25",
       "err": false,
       "note": "",
       "od": false,
@@ -626,6 +598,18 @@
       "s": "2026-10-01",
       "e": "2026-10-03",
       "c": "2026-10-02",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "1622 Linn St Cincinnati OH (Echo)",
+      "t": "Echo",
+      "l": "onhold",
+      "f": false,
+      "a": 251477.17,
+      "s": "2026-09-30",
+      "e": "2026-10-02",
+      "c": "2026-10-01",
       "err": false,
       "note": ""
     },
@@ -1026,18 +1010,6 @@
       "note": ""
     },
     {
-      "n": "12503 Livernois Detroit Michigan 48204",
-      "t": "EMD",
-      "l": "onhold",
-      "f": false,
-      "a": 100000.0,
-      "s": "2026-11-30",
-      "e": "2027-02-12",
-      "c": "2027-03-13",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "1833 Nena Hills Drive Tallahassee FL 32304",
       "t": "DC",
       "l": "onhold",
@@ -1242,7 +1214,7 @@
       "note": ""
     },
     {
-      "n": "5295 Hollister Street Houston Texas 77040",
+      "n": "5295 Hollister Street Houston TX (EMD2)",
       "t": "EMD",
       "l": "onhold",
       "f": false,
@@ -1262,6 +1234,30 @@
       "s": "2026-12-20",
       "e": "2026-12-22",
       "c": "2026-12-21",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "1620 Mary St Dallas Texas 75206",
+      "t": "DC",
+      "l": "probable",
+      "f": false,
+      "a": 600000.0,
+      "s": "2026-12-04",
+      "e": "2026-12-06",
+      "c": "2026-12-05",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "14542 Grassy Cove Circle Orlando FL 32824",
+      "t": "EMD",
+      "l": "onhold",
+      "f": false,
+      "a": 3000.0,
+      "s": "2026-11-30",
+      "e": "2026-12-07",
+      "c": "2026-12-15",
       "err": false,
       "note": ""
     }
