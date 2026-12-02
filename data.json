@@ -33,7 +33,7 @@
   ],
   "capital_in": 2020000.0,
   "capital_returned": 0.0,
-  "generated": "2026-12-01T09:13:11-06:00",
+  "generated": "2026-12-02T07:29:58-06:00",
   "source": "HubSpot RQF pipelines: EMD, POF, Stack, Double Close, Echo, GAP",
   "notes": "Pool = capital ledger (capital_events.json) summed to today: contributions in minus returns to investors. Deployed(confirmed,f=true)=Wired Amount out, no Return Wire Amount logged (GAP only if Signed&Funded after 2026-03-01); out from Signed&Funded until returned. err=true: HubSpot record inconsistent but still counted until corrected. probable=02-approved + committed-not-yet-wired. onhold=00/01 pipeline watch (not in math).",
   "deals": [
@@ -49,7 +49,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 547
+      "odd": 548
     },
     {
       "n": "124 S Mockingbird Cir #A & B, Cedar Creek, Texas 78612",
@@ -57,13 +57,13 @@
       "l": "confirmed",
       "f": true,
       "a": 1000.0,
-      "s": "2026-12-01",
+      "s": "2026-12-02",
       "e": "2027-12-31",
-      "c": "2026-12-01",
+      "c": "2026-12-02",
       "err": true,
       "note": "HubSpot: stage says returned/fell-through, no return amount",
       "od": true,
-      "odd": 508
+      "odd": 509
     },
     {
       "n": "1717 Crimson Cir Memphis TN",
@@ -77,7 +77,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 347
+      "odd": 348
     },
     {
       "n": "601 E Beach Dr Galveston TX",
@@ -91,7 +91,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 9
+      "odd": 10
     },
     {
       "n": "18410 FM1314 Conroe TX",
@@ -105,7 +105,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 138
+      "odd": 139
     },
     {
       "n": "2909 N 3rd Way Ridgefield WA (1st Pos Gap)",
@@ -119,7 +119,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 63
+      "odd": 64
     },
     {
       "n": "Custer Crossing RV Park in SD w Mundo",
@@ -133,7 +133,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 50
+      "odd": 51
     },
     {
       "n": "68, 78, and 44 E Bridge Street, Big Sandy TN (148)",
@@ -147,7 +147,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 119
+      "odd": 120
     },
     {
       "n": "68, 78, and 44 E Bridge Street, Big Sandy TN (205)",
@@ -161,7 +161,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 90
+      "odd": 91
     },
     {
       "n": "4914 357th St S Roy WA",
@@ -189,7 +189,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 55
+      "odd": 56
     },
     {
       "n": "4314 N Suncoast Blvd Crystal River FL (EMD)",
@@ -203,21 +203,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 4
-    },
-    {
-      "n": "66 Units in El Campo  El Campo Texas 77437",
-      "t": "EMD",
-      "l": "confirmed",
-      "f": true,
-      "a": 30000.0,
-      "s": "2026-10-28",
-      "e": "2027-12-31",
-      "c": "2026-10-28",
-      "err": false,
-      "note": "",
-      "od": true,
-      "odd": 1
+      "odd": 5
     },
     {
       "n": "4604 Grove Street West Palm Beach FL (EMD)",
@@ -231,7 +217,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 1
+      "odd": 2
     },
     {
       "n": "381 E Colorado Dr Bayfield CO",
@@ -259,7 +245,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 8
+      "odd": 9
     },
     {
       "n": "757 Balmoral Dr Davenport Florida",
@@ -267,9 +253,9 @@
       "l": "confirmed",
       "f": true,
       "a": 164000.0,
-      "s": "2026-12-01",
+      "s": "2026-12-02",
       "e": "2027-12-31",
-      "c": "2026-12-01",
+      "c": "2026-12-02",
       "err": false,
       "note": "",
       "od": false,
@@ -602,6 +588,18 @@
       "note": ""
     },
     {
+      "n": "66 Units in El Campo  El Campo Texas 77437",
+      "t": "EMD",
+      "l": "onhold",
+      "f": false,
+      "a": 30000.0,
+      "s": "2026-10-27",
+      "e": "2026-12-01",
+      "c": "2026-11-30",
+      "err": false,
+      "note": ""
+    },
+    {
       "n": "1622 Linn St Cincinnati OH (Echo)",
       "t": "Echo",
       "l": "onhold",
@@ -746,18 +744,6 @@
       "note": ""
     },
     {
-      "n": "905 Nerium Trail Evans GA (Stack)",
-      "t": "Stack",
-      "l": "onhold",
-      "f": false,
-      "a": 6000.0,
-      "s": "2026-11-12",
-      "e": "2026-11-14",
-      "c": "2026-11-13",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "11450 Garbor Dr Warren MI",
       "t": "DC",
       "l": "probable",
@@ -814,18 +800,6 @@
       "s": "2026-11-11",
       "e": "2026-11-13",
       "c": "2026-11-12",
-      "err": false,
-      "note": ""
-    },
-    {
-      "n": "2961 Stone Mountain St Lithonia GA",
-      "t": "Stack",
-      "l": "probable",
-      "f": false,
-      "a": 84121.24,
-      "s": "2026-11-12",
-      "e": "2026-11-14",
-      "c": "2026-11-13",
       "err": false,
       "note": ""
     },
@@ -974,18 +948,6 @@
       "note": ""
     },
     {
-      "n": "140 E Commerce Ave Grand Rivers KY (Stack)",
-      "t": "Stack",
-      "l": "probable",
-      "f": false,
-      "a": 1225000.0,
-      "s": "2026-12-05",
-      "e": "2026-12-07",
-      "c": "2026-12-06",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "Dickinson ND 58601 Portfolio (Stack)",
       "t": "Stack",
       "l": "onhold",
@@ -1022,24 +984,12 @@
       "note": ""
     },
     {
-      "n": "140 East Commerce Ave Grand Rivers KY (Stack)",
-      "t": "Stack",
-      "l": "onhold",
-      "f": false,
-      "a": 90000.0,
-      "s": "2026-12-31",
-      "e": "2027-01-02",
-      "c": "2027-01-01",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "6271 U.S. 11 Canton New York 13617",
       "t": "EMD",
       "l": "onhold",
       "f": false,
       "a": 10000.0,
-      "s": "2026-12-01",
+      "s": "2026-12-02",
       "e": "2026-12-06",
       "c": "2026-12-11",
       "err": false,
@@ -1135,7 +1085,7 @@
       "l": "onhold",
       "f": false,
       "a": 10000.0,
-      "s": "2026-12-01",
+      "s": "2026-12-02",
       "e": "2026-12-07",
       "c": "2026-12-21",
       "err": false,
@@ -1147,7 +1097,7 @@
       "l": "onhold",
       "f": false,
       "a": 40000.0,
-      "s": "2026-12-01",
+      "s": "2026-12-02",
       "e": "2026-12-07",
       "c": "2026-12-31",
       "err": false,
@@ -1166,7 +1116,7 @@
       "note": ""
     },
     {
-      "n": "10248 Snead Circle North Sun City Arizona 85351",
+      "n": "10248 Snead Cir N Sun City AZ",
       "t": "Echo",
       "l": "onhold",
       "f": false,
@@ -1219,14 +1169,14 @@
       "l": "onhold",
       "f": false,
       "a": 27000.0,
-      "s": "2026-12-01",
+      "s": "2026-12-02",
       "e": "2026-12-13",
       "c": "2026-12-19",
       "err": false,
       "note": ""
     },
     {
-      "n": "3106 West Pikes Peak Avenue Colorado Springs Colorado 80904",
+      "n": "3106 W Pikes Peak AveColorado Springs CO",
       "t": "Stack",
       "l": "onhold",
       "f": false,
@@ -1255,9 +1205,21 @@
       "l": "onhold",
       "f": false,
       "a": 3000.0,
-      "s": "2026-12-01",
+      "s": "2026-12-02",
       "e": "2026-12-07",
       "c": "2026-12-15",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "7931 7th Court South Birmingham AL 35206",
+      "t": "EMD",
+      "l": "onhold",
+      "f": false,
+      "a": 6500.0,
+      "s": "2026-11-30",
+      "e": "2026-12-02",
+      "c": "2026-12-02",
       "err": false,
       "note": ""
     }
