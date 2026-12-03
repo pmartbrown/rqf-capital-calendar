@@ -33,7 +33,7 @@
   ],
   "capital_in": 2020000.0,
   "capital_returned": 0.0,
-  "generated": "2026-12-02T07:29:58-06:00",
+  "generated": "2026-12-03T10:15:12-06:00",
   "source": "HubSpot RQF pipelines: EMD, POF, Stack, Double Close, Echo, GAP",
   "notes": "Pool = capital ledger (capital_events.json) summed to today: contributions in minus returns to investors. Deployed(confirmed,f=true)=Wired Amount out, no Return Wire Amount logged (GAP only if Signed&Funded after 2026-03-01); out from Signed&Funded until returned. err=true: HubSpot record inconsistent but still counted until corrected. probable=02-approved + committed-not-yet-wired. onhold=00/01 pipeline watch (not in math).",
   "deals": [
@@ -49,7 +49,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 548
+      "odd": 549
     },
     {
       "n": "124 S Mockingbird Cir #A & B, Cedar Creek, Texas 78612",
@@ -57,13 +57,13 @@
       "l": "confirmed",
       "f": true,
       "a": 1000.0,
-      "s": "2026-12-02",
+      "s": "2026-12-03",
       "e": "2027-12-31",
-      "c": "2026-12-02",
+      "c": "2026-12-03",
       "err": true,
       "note": "HubSpot: stage says returned/fell-through, no return amount",
       "od": true,
-      "odd": 509
+      "odd": 510
     },
     {
       "n": "1717 Crimson Cir Memphis TN",
@@ -77,7 +77,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 348
+      "odd": 349
     },
     {
       "n": "601 E Beach Dr Galveston TX",
@@ -91,7 +91,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 10
+      "odd": 11
     },
     {
       "n": "18410 FM1314 Conroe TX",
@@ -105,7 +105,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 139
+      "odd": 140
     },
     {
       "n": "2909 N 3rd Way Ridgefield WA (1st Pos Gap)",
@@ -119,7 +119,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 64
+      "odd": 65
     },
     {
       "n": "Custer Crossing RV Park in SD w Mundo",
@@ -133,7 +133,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 51
+      "odd": 52
     },
     {
       "n": "68, 78, and 44 E Bridge Street, Big Sandy TN (148)",
@@ -147,7 +147,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 120
+      "odd": 121
     },
     {
       "n": "68, 78, and 44 E Bridge Street, Big Sandy TN (205)",
@@ -161,7 +161,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 91
+      "odd": 92
     },
     {
       "n": "4914 357th St S Roy WA",
@@ -189,7 +189,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 56
+      "odd": 57
     },
     {
       "n": "4314 N Suncoast Blvd Crystal River FL (EMD)",
@@ -203,7 +203,21 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 5
+      "odd": 6
+    },
+    {
+      "n": "4314 N Suncoast Blvd Crystal River FL (Stack)",
+      "t": "Stack",
+      "l": "confirmed",
+      "f": true,
+      "a": 628426.21,
+      "s": "2026-12-02",
+      "e": "2027-12-31",
+      "c": "2026-12-02",
+      "err": false,
+      "note": "",
+      "od": false,
+      "odd": 0
     },
     {
       "n": "4604 Grove Street West Palm Beach FL (EMD)",
@@ -217,7 +231,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 2
+      "odd": 3
     },
     {
       "n": "381 E Colorado Dr Bayfield CO",
@@ -245,7 +259,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 9
+      "odd": 10
     },
     {
       "n": "757 Balmoral Dr Davenport Florida",
@@ -253,9 +267,9 @@
       "l": "confirmed",
       "f": true,
       "a": 164000.0,
-      "s": "2026-12-02",
+      "s": "2026-12-03",
       "e": "2027-12-31",
-      "c": "2026-12-02",
+      "c": "2026-12-03",
       "err": false,
       "note": "",
       "od": false,
@@ -270,6 +284,20 @@
       "s": "2026-11-19",
       "e": "2027-12-31",
       "c": "2026-11-19",
+      "err": false,
+      "note": "",
+      "od": false,
+      "odd": 0
+    },
+    {
+      "n": "5295 Hollister Street Houston TX (EMD2)",
+      "t": "EMD",
+      "l": "confirmed",
+      "f": true,
+      "a": 27000.0,
+      "s": "2026-12-01",
+      "e": "2027-12-31",
+      "c": "2026-12-01",
       "err": false,
       "note": "",
       "od": false,
@@ -344,18 +372,6 @@
       "s": "2026-09-08",
       "e": "2026-09-10",
       "c": "2026-09-09",
-      "err": false,
-      "note": ""
-    },
-    {
-      "n": "4160 US 49 Florence MS (Stack)",
-      "t": "Stack",
-      "l": "onhold",
-      "f": false,
-      "a": 476000.0,
-      "s": "2026-06-09",
-      "e": "2026-06-11",
-      "c": "2026-06-10",
       "err": false,
       "note": ""
     },
@@ -444,18 +460,6 @@
       "note": ""
     },
     {
-      "n": "1258 Pinkham Rd East Burke VT",
-      "t": "Stack",
-      "l": "onhold",
-      "f": false,
-      "a": 413750.0,
-      "s": "2026-09-29",
-      "e": "2026-10-01",
-      "c": "2026-09-30",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "10037 Empire Rd Oakland CA (Stack)",
       "t": "Stack",
       "l": "onhold",
@@ -528,30 +532,6 @@
       "note": ""
     },
     {
-      "n": "16517 Cherrylawn St Detroit MI (Stack)",
-      "t": "Stack",
-      "l": "onhold",
-      "f": false,
-      "a": 52293.0,
-      "s": "2026-09-29",
-      "e": "2026-10-01",
-      "c": "2026-09-30",
-      "err": false,
-      "note": ""
-    },
-    {
-      "n": "4314 N Suncoast Blvd Crystal River FL (Stack)",
-      "t": "Stack",
-      "l": "onhold",
-      "f": false,
-      "a": 500000.0,
-      "s": "2026-10-27",
-      "e": "2026-10-29",
-      "c": "2026-10-28",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "4604 Grove Street West Palm Beach FL (DC)",
       "t": "DC",
       "l": "onhold",
@@ -588,30 +568,6 @@
       "note": ""
     },
     {
-      "n": "66 Units in El Campo  El Campo Texas 77437",
-      "t": "EMD",
-      "l": "onhold",
-      "f": false,
-      "a": 30000.0,
-      "s": "2026-10-27",
-      "e": "2026-12-01",
-      "c": "2026-11-30",
-      "err": false,
-      "note": ""
-    },
-    {
-      "n": "1622 Linn St Cincinnati OH (Echo)",
-      "t": "Echo",
-      "l": "onhold",
-      "f": false,
-      "a": 251477.17,
-      "s": "2026-09-30",
-      "e": "2026-10-02",
-      "c": "2026-10-01",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "2129 W Anderson Ave Phoenix AZ (Stack)",
       "t": "Stack",
       "l": "onhold",
@@ -632,18 +588,6 @@
       "s": "2026-11-16",
       "e": "2026-11-18",
       "c": "2026-11-17",
-      "err": false,
-      "note": ""
-    },
-    {
-      "n": "304 N Porter St Lampasas TX (Echo)",
-      "t": "Echo",
-      "l": "onhold",
-      "f": false,
-      "a": 24715.0,
-      "s": "2026-10-06",
-      "e": "2026-10-08",
-      "c": "2026-10-07",
       "err": false,
       "note": ""
     },
@@ -764,18 +708,6 @@
       "s": "2026-11-26",
       "e": "2026-11-28",
       "c": "2026-11-27",
-      "err": false,
-      "note": ""
-    },
-    {
-      "n": "5295 Hollister St Houston TX",
-      "t": "EMD",
-      "l": "onhold",
-      "f": false,
-      "a": 27000.0,
-      "s": "2026-11-02",
-      "e": "2026-12-07",
-      "c": "2027-12-18",
       "err": false,
       "note": ""
     },
@@ -960,18 +892,6 @@
       "note": ""
     },
     {
-      "n": "419 3rd Ave S Lake Worth Beach FL",
-      "t": "Echo",
-      "l": "onhold",
-      "f": false,
-      "a": 95000.0,
-      "s": "2026-11-29",
-      "e": "2026-12-01",
-      "c": "2026-11-30",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "1833 Nena Hills Drive Tallahassee FL 32304",
       "t": "DC",
       "l": "onhold",
@@ -989,7 +909,7 @@
       "l": "onhold",
       "f": false,
       "a": 10000.0,
-      "s": "2026-12-02",
+      "s": "2026-12-03",
       "e": "2026-12-06",
       "c": "2026-12-11",
       "err": false,
@@ -1068,24 +988,12 @@
       "note": ""
     },
     {
-      "n": "20417 Arkansas 45 Morrow Arkansas 72749",
-      "t": "EMD",
-      "l": "onhold",
-      "f": false,
-      "a": 6000.0,
-      "s": "2026-11-26",
-      "e": "2026-11-28",
-      "c": "2026-11-30",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "1225 Bailey Avenue Jackson Mississippi 39203",
       "t": "EMD",
       "l": "onhold",
       "f": false,
       "a": 10000.0,
-      "s": "2026-12-02",
+      "s": "2026-12-03",
       "e": "2026-12-07",
       "c": "2026-12-21",
       "err": false,
@@ -1097,7 +1005,7 @@
       "l": "onhold",
       "f": false,
       "a": 40000.0,
-      "s": "2026-12-02",
+      "s": "2026-12-03",
       "e": "2026-12-07",
       "c": "2026-12-31",
       "err": false,
@@ -1164,18 +1072,6 @@
       "note": ""
     },
     {
-      "n": "5295 Hollister Street Houston TX (EMD2)",
-      "t": "EMD",
-      "l": "onhold",
-      "f": false,
-      "a": 27000.0,
-      "s": "2026-12-02",
-      "e": "2026-12-13",
-      "c": "2026-12-19",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "3106 W Pikes Peak AveColorado Springs CO",
       "t": "Stack",
       "l": "onhold",
@@ -1188,7 +1084,7 @@
       "note": ""
     },
     {
-      "n": "1620 Mary St Dallas Texas 75206",
+      "n": "1620 Mary St Dallas TX",
       "t": "DC",
       "l": "probable",
       "f": false,
@@ -1205,7 +1101,7 @@
       "l": "onhold",
       "f": false,
       "a": 3000.0,
-      "s": "2026-12-02",
+      "s": "2026-12-03",
       "e": "2026-12-07",
       "c": "2026-12-15",
       "err": false,
@@ -1220,6 +1116,66 @@
       "s": "2026-11-30",
       "e": "2026-12-02",
       "c": "2026-12-02",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "1711 Northwest Ferris Avenue Lawton OK 73507",
+      "t": "DC",
+      "l": "onhold",
+      "f": false,
+      "a": 56000.0,
+      "s": "2026-12-03",
+      "e": "2026-12-05",
+      "c": "2026-12-04",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "1537 East 84th Street Cleveland OH 44103",
+      "t": "DC",
+      "l": "onhold",
+      "f": false,
+      "a": 53000.0,
+      "s": "2026-12-03",
+      "e": "2026-12-05",
+      "c": "2026-12-04",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "3412 Essex Avenue Atlanta Georgia 30339",
+      "t": "Stack",
+      "l": "onhold",
+      "f": false,
+      "a": 22000.0,
+      "s": "2026-12-15",
+      "e": "2026-12-17",
+      "c": "2026-12-16",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "24304 South 207th Place Queen Creek AZ 85242",
+      "t": "DC",
+      "l": "probable",
+      "f": false,
+      "a": 1400000.0,
+      "s": "2026-12-10",
+      "e": "2026-12-12",
+      "c": "2026-12-11",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "345 Cedar Street Belhaven NC 27810",
+      "t": "DC",
+      "l": "probable",
+      "f": false,
+      "a": 130000.0,
+      "s": "2026-12-03",
+      "e": "2026-12-05",
+      "c": "2026-12-04",
       "err": false,
       "note": ""
     }
