@@ -33,7 +33,7 @@
   ],
   "capital_in": 2020000.0,
   "capital_returned": 0.0,
-  "generated": "2026-12-08T15:42:44-06:00",
+  "generated": "2026-12-09T00:22:42-06:00",
   "source": "HubSpot RQF pipelines: EMD, POF, Stack, Double Close, Echo, GAP",
   "notes": "Pool = capital ledger (capital_events.json) summed to today: contributions in minus returns to investors. Deployed(confirmed,f=true)=Wired Amount out, no Return Wire Amount logged (GAP only if Signed&Funded after 2026-03-01); out from Signed&Funded until returned. err=true: HubSpot record inconsistent but still counted until corrected. probable=02-approved + committed-not-yet-wired. onhold=00/01 pipeline watch (not in math).",
   "deals": [
@@ -49,7 +49,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 554
+      "odd": 555
     },
     {
       "n": "124 S Mockingbird Cir #A & B, Cedar Creek, Texas 78612",
@@ -57,13 +57,13 @@
       "l": "confirmed",
       "f": true,
       "a": 1000.0,
-      "s": "2026-12-08",
+      "s": "2026-12-09",
       "e": "2027-12-31",
-      "c": "2026-12-08",
+      "c": "2026-12-09",
       "err": true,
       "note": "HubSpot: stage says returned/fell-through, no return amount",
       "od": true,
-      "odd": 515
+      "odd": 516
     },
     {
       "n": "1717 Crimson Cir Memphis TN",
@@ -77,7 +77,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 354
+      "odd": 355
     },
     {
       "n": "601 E Beach Dr Galveston TX",
@@ -91,7 +91,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 16
+      "odd": 17
     },
     {
       "n": "18410 FM1314 Conroe TX",
@@ -105,7 +105,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 145
+      "odd": 146
     },
     {
       "n": "2909 N 3rd Way Ridgefield WA (1st Pos Gap)",
@@ -119,7 +119,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 70
+      "odd": 71
     },
     {
       "n": "Custer Crossing RV Park in SD w Mundo",
@@ -133,7 +133,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 57
+      "odd": 58
     },
     {
       "n": "68, 78, and 44 E Bridge Street, Big Sandy TN (148)",
@@ -147,7 +147,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 126
+      "odd": 127
     },
     {
       "n": "68, 78, and 44 E Bridge Street, Big Sandy TN (205)",
@@ -161,7 +161,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 97
+      "odd": 98
     },
     {
       "n": "4914 357th St S Roy WA",
@@ -189,7 +189,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 62
+      "odd": 63
     },
     {
       "n": "4604 Grove Street West Palm Beach FL (EMD)",
@@ -203,7 +203,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 8
+      "odd": 9
     },
     {
       "n": "381 E Colorado Dr Bayfield CO",
@@ -231,7 +231,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 15
+      "odd": 16
     },
     {
       "n": "757 Balmoral Dr Davenport Florida",
@@ -239,9 +239,9 @@
       "l": "confirmed",
       "f": true,
       "a": 164000.0,
-      "s": "2026-12-08",
+      "s": "2026-12-09",
       "e": "2027-12-31",
-      "c": "2026-12-08",
+      "c": "2026-12-09",
       "err": false,
       "note": "",
       "od": false,
@@ -273,7 +273,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 3
+      "odd": 4
     },
     {
       "n": "5295 Hollister Street Houston TX (EMD2)",
@@ -974,18 +974,6 @@
       "note": ""
     },
     {
-      "n": "1368 Torrance Ave Sunnyvale CA",
-      "t": "DC",
-      "l": "onhold",
-      "f": false,
-      "a": 1200000.0,
-      "s": "2026-12-02",
-      "e": "2026-12-04",
-      "c": "2026-12-03",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "1620 Mary St Dallas TX",
       "t": "DC",
       "l": "probable",
@@ -994,18 +982,6 @@
       "s": "2026-12-04",
       "e": "2026-12-06",
       "c": "2026-12-05",
-      "err": false,
-      "note": ""
-    },
-    {
-      "n": "1711 Northwest Ferris Avenue Lawton OK 73507",
-      "t": "DC",
-      "l": "onhold",
-      "f": false,
-      "a": 56000.0,
-      "s": "2026-12-03",
-      "e": "2026-12-05",
-      "c": "2026-12-04",
       "err": false,
       "note": ""
     },
@@ -1111,7 +1087,7 @@
       "l": "onhold",
       "f": false,
       "a": 520000.0,
-      "s": "2026-12-08",
+      "s": "2026-12-09",
       "e": "2026-12-22",
       "c": "2026-12-31",
       "err": false,
@@ -1135,7 +1111,7 @@
       "l": "onhold",
       "f": false,
       "a": 520000.0,
-      "s": "2026-12-08",
+      "s": "2026-12-09",
       "e": "2026-12-12",
       "c": "2026-12-21",
       "err": false,
