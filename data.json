@@ -33,7 +33,7 @@
   ],
   "capital_in": 2020000.0,
   "capital_returned": 0.0,
-  "generated": "2026-12-10T22:06:02-06:00",
+  "generated": "2026-12-11T15:40:44-06:00",
   "source": "HubSpot RQF pipelines: EMD, POF, Stack, Double Close, Echo, GAP",
   "notes": "Pool = capital ledger (capital_events.json) summed to today: contributions in minus returns to investors. Deployed(confirmed,f=true)=Wired Amount out, no Return Wire Amount logged (GAP only if Signed&Funded after 2026-03-01); out from Signed&Funded until returned. err=true: HubSpot record inconsistent but still counted until corrected. probable=02-approved + committed-not-yet-wired. onhold=00/01 pipeline watch (not in math).",
   "deals": [
@@ -248,20 +248,6 @@
       "odd": 0
     },
     {
-      "n": "16039 Shellcracker Rd Jacksonville FL",
-      "t": "Stack",
-      "l": "confirmed",
-      "f": true,
-      "a": 309481.94,
-      "s": "2026-12-03",
-      "e": "2026-12-04",
-      "c": "2026-12-03",
-      "err": false,
-      "note": "",
-      "od": false,
-      "odd": 0
-    },
-    {
       "n": "Dickinson ND 58601 Portfolio  (EMD)",
       "t": "EMD",
       "l": "confirmed",
@@ -284,6 +270,20 @@
       "s": "2026-12-01",
       "e": "2027-12-31",
       "c": "2026-12-01",
+      "err": false,
+      "note": "",
+      "od": false,
+      "odd": 0
+    },
+    {
+      "n": "Ogdensburg, NY 47-Unit Portfolio",
+      "t": "EMD",
+      "l": "confirmed",
+      "f": true,
+      "a": 22500.0,
+      "s": "2026-12-10",
+      "e": "2027-12-31",
+      "c": "2026-12-10",
       "err": false,
       "note": "",
       "od": false,
@@ -1046,14 +1046,14 @@
       "note": ""
     },
     {
-      "n": "2555 Foothill Boulevard Oakland California 94601",
+      "n": "7 Building Multifamily Portfolio  Oakland California 94107",
       "t": "EMD",
       "l": "onhold",
       "f": false,
       "a": 520000.0,
-      "s": "2026-12-11",
-      "e": "2026-12-17",
-      "c": "2026-12-29",
+      "s": "2026-12-10",
+      "e": "2026-12-12",
+      "c": "2026-12-21",
       "err": false,
       "note": ""
     },
@@ -1066,18 +1066,6 @@
       "s": "2026-07-20",
       "e": "2026-07-22",
       "c": "2026-07-21",
-      "err": false,
-      "note": ""
-    },
-    {
-      "n": "7 Building Multifamily Portfolio  Oakland California 94107",
-      "t": "EMD",
-      "l": "onhold",
-      "f": false,
-      "a": 520000.0,
-      "s": "2026-12-10",
-      "e": "2026-12-12",
-      "c": "2026-12-21",
       "err": false,
       "note": ""
     },
@@ -1096,7 +1084,7 @@
     {
       "n": "325 Round Lake Road Rhinebeck NY (Stack)",
       "t": "Stack",
-      "l": "onhold",
+      "l": "probable",
       "f": false,
       "a": 102200.0,
       "s": "2026-11-12",
@@ -1106,26 +1094,26 @@
       "note": ""
     },
     {
-      "n": "9 East 4th Street Jamestown New York 14701",
+      "n": "325 Round Lake Road Rhinebeck NY (EMD)",
+      "t": "EMD",
+      "l": "onhold",
+      "f": false,
+      "a": 73000.0,
+      "s": "2026-12-11",
+      "e": "2026-12-13",
+      "c": "2026-12-12",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "9-25 E 4th Street, Jamestown, NY",
       "t": "EMD",
       "l": "onhold",
       "f": false,
       "a": 20000.0,
       "s": "2026-12-11",
       "e": "2027-01-09",
-      "c": "2027-01-28",
-      "err": false,
-      "note": ""
-    },
-    {
-      "n": "Ogdensburg, NY 47-Unit Portfolio",
-      "t": "EMD",
-      "l": "onhold",
-      "f": false,
-      "a": 22500.0,
-      "s": "2026-12-11",
-      "e": "2026-12-19",
-      "c": "2026-12-18",
+      "c": "2027-01-21",
       "err": false,
       "note": ""
     },
@@ -1150,6 +1138,30 @@
       "s": "2026-12-11",
       "e": "2027-01-09",
       "c": "2027-01-29",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "1911 Wilcox Street Indianapolis Indiana 46222",
+      "t": "Stack",
+      "l": "onhold",
+      "f": false,
+      "a": 22000.0,
+      "s": "2026-12-13",
+      "e": "2026-12-15",
+      "c": "2026-12-14",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "151 Seven Bridges Road Chappaqua NY",
+      "t": "EMD",
+      "l": "onhold",
+      "f": false,
+      "a": 57500.0,
+      "s": "2026-12-11",
+      "e": "2026-12-25",
+      "c": "2026-12-24",
       "err": false,
       "note": ""
     }
