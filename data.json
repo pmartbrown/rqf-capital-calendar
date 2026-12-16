@@ -33,7 +33,7 @@
   ],
   "capital_in": 2020000.0,
   "capital_returned": 0.0,
-  "generated": "2026-12-15T20:46:28-06:00",
+  "generated": "2026-12-16T07:55:55-06:00",
   "source": "HubSpot RQF pipelines: EMD, POF, Stack, Double Close, Echo, GAP",
   "notes": "Pool = capital ledger (capital_events.json) summed to today: contributions in minus returns to investors. Deployed(confirmed,f=true)=Wired Amount out, no Return Wire Amount logged (GAP only if Signed&Funded after 2026-03-01); out from Signed&Funded until returned. err=true: HubSpot record inconsistent but still counted until corrected. probable=02-approved + committed-not-yet-wired. onhold=00/01 pipeline watch (not in math).",
   "deals": [
@@ -970,6 +970,78 @@
       "s": "2027-02-15",
       "e": "2027-02-17",
       "c": "2027-02-16",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "11 Southwest Birch Drive Hermiston Oregon 97838",
+      "t": "EMD",
+      "l": "onhold",
+      "f": false,
+      "a": 22222.0,
+      "s": "2026-12-16",
+      "e": "2027-01-01",
+      "c": "2026-12-31",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "TEST - please ignore Test UT 84101",
+      "t": "Stack",
+      "l": "onhold",
+      "f": false,
+      "a": 75000.0,
+      "s": "2027-01-14",
+      "e": "2027-01-16",
+      "c": "2027-01-15",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "6545 10760 North Highland UT 84003",
+      "t": "EMD",
+      "l": "onhold",
+      "f": false,
+      "a": 50000.0,
+      "s": "2026-12-16",
+      "e": "2027-01-01",
+      "c": "2027-01-08",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "4821 W Juniper Hollow Ln Testville UT 84101",
+      "t": "Stack",
+      "l": "onhold",
+      "f": false,
+      "a": 100000.0,
+      "s": "2027-01-14",
+      "e": "2027-01-16",
+      "c": "2027-01-15",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "655 N Birchwood Terrace Testville UT 84101",
+      "t": "EMD",
+      "l": "onhold",
+      "f": false,
+      "a": 100000.0,
+      "s": "2026-12-16",
+      "e": "2027-01-09",
+      "c": "2027-01-15",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "4803 South Henderson Street Seattle WA 98118",
+      "t": "Stack",
+      "l": "onhold",
+      "f": false,
+      "a": 3500000.0,
+      "s": "2027-01-30",
+      "e": "2027-02-01",
+      "c": "2027-01-31",
       "err": false,
       "note": ""
     }
