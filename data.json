@@ -33,7 +33,7 @@
   ],
   "capital_in": 2020000.0,
   "capital_returned": 0.0,
-  "generated": "2026-12-17T10:15:03-06:00",
+  "generated": "2026-12-17T14:55:03-06:00",
   "source": "HubSpot RQF pipelines: EMD, POF, Stack, Double Close, Echo, GAP",
   "notes": "Pool = capital ledger (capital_events.json) summed to today: contributions in minus returns to investors. Deployed(confirmed,f=true)=Wired Amount out, no Return Wire Amount logged (GAP only if Signed&Funded after 2026-03-01); out from Signed&Funded until returned. err=true: HubSpot record inconsistent but still counted until corrected. probable=02-approved + committed-not-yet-wired. onhold=00/01 pipeline watch (not in math).",
   "deals": [
@@ -416,18 +416,6 @@
       "note": ""
     },
     {
-      "n": "2100 Carlyle Dr Las Cruces NM",
-      "t": "Stack",
-      "l": "probable",
-      "f": false,
-      "a": 60800.0,
-      "s": "2026-11-26",
-      "e": "2026-11-28",
-      "c": "2026-11-27",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "2551 San Pablo Ave Oakland CA",
       "t": "Stack",
       "l": "probable",
@@ -800,18 +788,6 @@
       "note": ""
     },
     {
-      "n": "4011-4083 Jefferson Avenue Texarkana AR 71854",
-      "t": "EMD",
-      "l": "onhold",
-      "f": false,
-      "a": 40000.0,
-      "s": "2026-12-05",
-      "e": "2026-12-07",
-      "c": "2026-12-31",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "213 W 4th Ave N Aurora MN",
       "t": "Stack",
       "l": "onhold",
@@ -962,7 +938,7 @@
       "f": false,
       "a": 20000.0,
       "s": "2026-12-17",
-      "e": "2027-01-09",
+      "e": "2026-12-26",
       "c": "2027-01-29",
       "err": false,
       "note": ""
@@ -1028,7 +1004,7 @@
       "note": ""
     },
     {
-      "n": "140 East Commerce Avenue Grand Rivers Kentucky 42045",
+      "n": "140 East Commerce Avenue Grand Rivers Kentucky (EMD)",
       "t": "EMD",
       "l": "onhold",
       "f": false,
