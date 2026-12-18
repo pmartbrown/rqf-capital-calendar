@@ -33,7 +33,7 @@
   ],
   "capital_in": 2020000.0,
   "capital_returned": 0.0,
-  "generated": "2026-12-18T12:36:56-06:00",
+  "generated": "2026-12-18T16:36:57-06:00",
   "source": "HubSpot RQF pipelines: EMD, POF, Stack, Double Close, Echo, GAP",
   "notes": "Pool = capital ledger (capital_events.json) summed to today: contributions in minus returns to investors. Deployed(confirmed,f=true)=Wired Amount out, no Return Wire Amount logged (GAP only if Signed&Funded after 2026-03-01); out from Signed&Funded until returned. err=true: HubSpot record inconsistent but still counted until corrected. probable=02-approved + committed-not-yet-wired. onhold=00/01 pipeline watch (not in math).",
   "deals": [
@@ -800,18 +800,6 @@
       "note": ""
     },
     {
-      "n": "10248 Snead Cir N Sun City AZ",
-      "t": "Echo",
-      "l": "onhold",
-      "f": false,
-      "a": 35000.0,
-      "s": "2026-12-09",
-      "e": "2026-12-11",
-      "c": "2026-12-10",
-      "err": false,
-      "note": ""
-    },
-    {
       "n": "3811 Holland Avenue Dallas TX",
       "t": "Stack",
       "l": "onhold",
@@ -1016,14 +1004,26 @@
       "note": ""
     },
     {
-      "n": "31 Lyles Church Lane Palmyra Virginia 22963",
+      "n": "31 Lyles Church Lane Palmyra VA",
       "t": "EMD",
       "l": "onhold",
       "f": false,
       "a": 9000.0,
       "s": "2026-12-18",
       "e": "2026-12-23",
-      "c": "2027-02-13",
+      "c": "2027-02-12",
+      "err": false,
+      "note": ""
+    },
+    {
+      "n": "400 W 15th Ave Emporia KS",
+      "t": "EMD",
+      "l": "onhold",
+      "f": false,
+      "a": 10000.0,
+      "s": "2026-12-18",
+      "e": "2027-01-23",
+      "c": "2027-02-07",
       "err": false,
       "note": ""
     }
