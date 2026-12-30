@@ -33,7 +33,7 @@
   ],
   "capital_in": 2020000.0,
   "capital_returned": 0.0,
-  "generated": "2026-12-29T15:42:04-06:00",
+  "generated": "2026-12-29T20:23:31-06:00",
   "source": "HubSpot RQF pipelines: EMD, POF, Stack, Double Close, Echo, GAP",
   "notes": "Pool = capital ledger (capital_events.json) summed to today: contributions in minus returns to investors. Deployed(confirmed,f=true)=Wired Amount out, no Return Wire Amount logged (GAP only if Signed&Funded after 2026-03-01); out from Signed&Funded until returned. err=true: HubSpot record inconsistent but still counted until corrected. probable=02-approved + committed-not-yet-wired. onhold=00/01 pipeline watch (not in math).",
   "deals": [
@@ -49,7 +49,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 575
+      "odd": 576
     },
     {
       "n": "124 S Mockingbird Cir #A & B, Cedar Creek, Texas 78612",
@@ -57,13 +57,13 @@
       "l": "confirmed",
       "f": true,
       "a": 1000.0,
-      "s": "2026-12-29",
+      "s": "2026-12-30",
       "e": "2027-12-31",
-      "c": "2026-12-29",
+      "c": "2026-12-30",
       "err": true,
       "note": "HubSpot: stage says returned/fell-through, no return amount",
       "od": true,
-      "odd": 536
+      "odd": 537
     },
     {
       "n": "1717 Crimson Cir Memphis TN",
@@ -77,7 +77,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 375
+      "odd": 376
     },
     {
       "n": "601 E Beach Dr Galveston TX",
@@ -91,7 +91,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 37
+      "odd": 38
     },
     {
       "n": "18410 FM1314 Conroe TX",
@@ -105,7 +105,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 166
+      "odd": 167
     },
     {
       "n": "2909 N 3rd Way Ridgefield WA (1st Pos Gap)",
@@ -119,7 +119,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 91
+      "odd": 92
     },
     {
       "n": "Custer Crossing RV Park in SD w Mundo",
@@ -133,7 +133,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 78
+      "odd": 79
     },
     {
       "n": "68, 78, and 44 E Bridge Street, Big Sandy TN (148)",
@@ -147,7 +147,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 147
+      "odd": 148
     },
     {
       "n": "68, 78, and 44 E Bridge Street, Big Sandy TN (205)",
@@ -161,7 +161,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 118
+      "odd": 119
     },
     {
       "n": "4914 357th St S Roy WA",
@@ -175,7 +175,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 9
+      "odd": 10
     },
     {
       "n": "3900 Marydale Way Modesto CA",
@@ -189,7 +189,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 83
+      "odd": 84
     },
     {
       "n": "4604 Grove Street West Palm Beach FL (EMD)",
@@ -203,7 +203,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 29
+      "odd": 30
     },
     {
       "n": "381 E Colorado Dr Bayfield CO",
@@ -216,8 +216,8 @@
       "c": "2026-11-03",
       "err": false,
       "note": "",
-      "od": false,
-      "odd": 0
+      "od": true,
+      "odd": 1
     },
     {
       "n": "Amsterdam NY Portfolio",
@@ -231,7 +231,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 36
+      "odd": 37
     },
     {
       "n": "757 Balmoral Dr Davenport Florida",
@@ -239,9 +239,9 @@
       "l": "confirmed",
       "f": true,
       "a": 164000.0,
-      "s": "2026-12-29",
+      "s": "2026-12-30",
       "e": "2027-12-31",
-      "c": "2026-12-29",
+      "c": "2026-12-30",
       "err": false,
       "note": "",
       "od": false,
@@ -301,7 +301,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 11
+      "odd": 12
     },
     {
       "n": "7428 Patton Detroit MI",
@@ -315,7 +315,7 @@
       "err": false,
       "note": "",
       "od": true,
-      "odd": 3
+      "odd": 4
     },
     {
       "n": "256 Yellow Snapdragon Davenport FL",
@@ -1007,7 +1007,7 @@
       "l": "onhold",
       "f": false,
       "a": 10000.0,
-      "s": "2026-12-29",
+      "s": "2026-12-30",
       "e": "2027-01-23",
       "c": "2027-02-07",
       "err": false,
